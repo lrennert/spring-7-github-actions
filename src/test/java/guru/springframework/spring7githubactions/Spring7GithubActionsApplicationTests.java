@@ -13,4 +13,9 @@ class Spring7GithubActionsApplicationTests {
 		assertThat(1).isEqualTo(1);
 	}
 
+	@Test
+	void test2() {
+		assertThat(1).isEqualTo(2);
+	}
+
 }
